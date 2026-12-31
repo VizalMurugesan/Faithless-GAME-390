@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: a36dcf6b1f577b046a412401d24be8a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1598698945134307731
+    second: zombiefront_attack-Sheet_0
+  - first:
+      213: 5646851392810594220
+    second: zombiefront_attack-Sheet_1
+  - first:
+      213: 143937131384348026
+    second: zombiefront_attack-Sheet_2
+  - first:
+      213: 8068351178765800944
+    second: zombiefront_attack-Sheet_3
+  - first:
+      213: -288558601784064509
+    second: zombiefront_attack-Sheet_4
+  - first:
+      213: -4531778800339885817
+    second: zombiefront_attack-Sheet_5
+  - first:
+      213: 2114338021555091182
+    second: zombiefront_attack-Sheet_6
+  - first:
+      213: -622611622268229627
+    second: zombiefront_attack-Sheet_7
+  - first:
+      213: 554226113083350293
+    second: zombiefront_attack-Sheet_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zombiefront_attack-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 142
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399a5876838bf2610800000000000000
+      internalID: 1598698945134307731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiefront_attack-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 0
+        width: 142
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf25e76c65ad5e40800000000000000
+      internalID: 5646851392810594220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiefront_attack-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 0
+        width: 142
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d1722fe0e5ff100800000000000000
+      internalID: 143937131384348026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiefront_attack-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 0
+        width: 142
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5907d26aa88ff60800000000000000
+      internalID: 8068351178765800944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiefront_attack-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 0
+        width: 142
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30607c30b75defbf0800000000000000
+      internalID: -288558601784064509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiefront_attack-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 0
+        width: 162
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70168150133eb11c0800000000000000
+      internalID: -4531778800339885817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiefront_attack-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 0
+        width: 142
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6b4e57a33a75d10800000000000000
+      internalID: 2114338021555091182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiefront_attack-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 0
+        width: 142
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5082cad370a0c57f0800000000000000
+      internalID: -622611622268229627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiefront_attack-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 142
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d1493a6b101b700800000000000000
+      internalID: 554226113083350293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zombiefront_attack-Sheet_0: 1598698945134307731
+      zombiefront_attack-Sheet_1: 5646851392810594220
+      zombiefront_attack-Sheet_2: 143937131384348026
+      zombiefront_attack-Sheet_3: 8068351178765800944
+      zombiefront_attack-Sheet_4: -288558601784064509
+      zombiefront_attack-Sheet_5: -4531778800339885817
+      zombiefront_attack-Sheet_6: 2114338021555091182
+      zombiefront_attack-Sheet_7: -622611622268229627
+      zombiefront_attack-Sheet_8: 554226113083350293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

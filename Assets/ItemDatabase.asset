@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a3c9e8f2b4d1a5c6e8f9d0a1b2c3d4e, type: 3}
+  m_Name: ItemDatabase
+  m_EditorClassIdentifier: 
+  allItems:
+  - itemID: Rosary
+    prefab: {fileID: 4295989098704002104, guid: 7cb657ea1457ea045a8946ee7af747c7, type: 3}
+  - itemID: Key
+    prefab: {fileID: 8639444938368396375, guid: 5178ebdcebe834849b763f303b660ab1, type: 3}
+  - itemID: Disarming Love
+    prefab: {fileID: 6591439849625986437, guid: 09257ecd0d011f44d861e1094de1fa5e, type: 3}
+  - itemID: Divine Bulwark
+    prefab: {fileID: 8963675829060354601, guid: 81f59994e00ce334bab48b0107c72865, type: 3}
+  - itemID: Saving Grace
+    prefab: {fileID: 3050853765622213417, guid: d427e027245986f4ea9be2d107bbe8ec, type: 3}
+  - itemID: Warding Ring
+    prefab: {fileID: 3374731198986953565, guid: 40141c210e3ed384eaaf9a23bdb4c411, type: 3}

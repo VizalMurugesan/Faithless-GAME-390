@@ -1,0 +1,850 @@
+fileFormatVersion: 2
+guid: 646264f8bfba19f4496b94f6e7babf87
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7724155836683841309
+    second: Spirit_VFX_0
+  - first:
+      213: -6664999135727292607
+    second: Spirit_VFX_1
+  - first:
+      213: 5186231415653099623
+    second: Spirit_VFX_2
+  - first:
+      213: 6136591738306547566
+    second: Spirit_VFX_3
+  - first:
+      213: -5311757641744580746
+    second: Spirit_VFX_4
+  - first:
+      213: 4103184539391104382
+    second: Spirit_VFX_5
+  - first:
+      213: -6362305214696231464
+    second: Spirit_VFX_6
+  - first:
+      213: 4780248397081270407
+    second: Spirit_VFX_7
+  - first:
+      213: -9165013583870532945
+    second: Spirit_VFX_8
+  - first:
+      213: -3232536353587318680
+    second: Spirit_VFX_9
+  - first:
+      213: 4672944972428487632
+    second: Spirit_VFX_10
+  - first:
+      213: 4342357206393059348
+    second: Spirit_VFX_11
+  - first:
+      213: 1512104560030196363
+    second: Spirit_VFX_12
+  - first:
+      213: 5928276869786842054
+    second: Spirit_VFX_13
+  - first:
+      213: 334913798356001413
+    second: Spirit_VFX_14
+  - first:
+      213: -539588051717229732
+    second: Spirit_VFX_15
+  - first:
+      213: -446731200638319439
+    second: Spirit_VFX_16
+  - first:
+      213: 5079626649669548202
+    second: Spirit_VFX_17
+  - first:
+      213: -2958847928010687206
+    second: Spirit_VFX_18
+  - first:
+      213: -91090490630840791
+    second: Spirit_VFX_19
+  - first:
+      213: 7021494732189573542
+    second: Spirit_VFX_20
+  - first:
+      213: 3417042275315426145
+    second: Spirit_VFX_21
+  - first:
+      213: 6514205550626658103
+    second: Spirit_VFX_22
+  - first:
+      213: 2182967436175713007
+    second: Spirit_VFX_23
+  - first:
+      213: -7080346767559369902
+    second: Spirit_VFX_24
+  - first:
+      213: 6560868317546428613
+    second: Spirit_VFX_25
+  - first:
+      213: 1322410670735961890
+    second: Spirit_VFX_26
+  - first:
+      213: 6511477781555248567
+    second: Spirit_VFX_27
+  - first:
+      213: -8025911545531888614
+    second: Spirit_VFX_28
+  - first:
+      213: 1645604889138895582
+    second: Spirit_VFX_29
+  - first:
+      213: -184092139501919314
+    second: Spirit_VFX_30
+  - first:
+      213: 599053128166141476
+    second: Spirit_VFX_31
+  - first:
+      213: -572600883633841624
+    second: Spirit_VFX_32
+  - first:
+      213: -6606372052368935454
+    second: Spirit_VFX_33
+  - first:
+      213: 4145376399694051366
+    second: Spirit_VFX_34
+  - first:
+      213: 8630723222931492215
+    second: Spirit_VFX_35
+  - first:
+      213: -247305062409333326
+    second: Spirit_VFX_36
+  - first:
+      213: 7939864361379057518
+    second: Spirit_VFX_37
+  - first:
+      213: -776073554880200672
+    second: Spirit_VFX_38
+  - first:
+      213: -1007340381396022823
+    second: Spirit_VFX_39
+  - first:
+      213: 8010512574228070736
+    second: Spirit_VFX_40
+  - first:
+      213: 9103717827055359323
+    second: Spirit_VFX_41
+  - first:
+      213: -987386717443028758
+    second: Spirit_VFX_42
+  - first:
+      213: 8249032151613909241
+    second: Spirit_VFX_43
+  - first:
+      213: -7426797530093780675
+    second: Spirit_VFX_44
+  - first:
+      213: -1756191259461312218
+    second: Spirit_VFX_45
+  - first:
+      213: -8965081706396720967
+    second: Spirit_VFX_46
+  - first:
+      213: 2856686678647632254
+    second: Spirit_VFX_47
+  - first:
+      213: 2513297210132415952
+    second: Spirit_VFX_48
+  - first:
+      213: -7800966273623219937
+    second: Spirit_VFX_49
+  - first:
+      213: -825609282182390453
+    second: Spirit_VFX_50
+  - first:
+      213: -2979800558444041120
+    second: Spirit_VFX_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_VFX_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fec432fc6b13b60800000000000000
+      internalID: 7724155836683841309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f60b6499a2183a0800000000000000
+      internalID: -6664999135727292607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76869f4aef139f740800000000000000
+      internalID: 5186231415653099623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fcb554cad892550800000000000000
+      internalID: 6136591738306547566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ff8d65198d846b0800000000000000
+      internalID: -5311757641744580746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e751846599071f830800000000000000
+      internalID: 4103184539391104382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_6
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd6a6dbd1d84b7a0800000000000000
+      internalID: -6362305214696231464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788d82e179ad65240800000000000000
+      internalID: 4780248397081270407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_8
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa264cb24b45fc080800000000000000
+      internalID: -9165013583870532945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86034e82059b323d0800000000000000
+      internalID: -3232536353587318680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db2c80b1b2a9d040800000000000000
+      internalID: 4672944972428487632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_11
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4187ae65fd6234c30800000000000000
+      internalID: 4342357206393059348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8229dbf5131cf410800000000000000
+      internalID: 1512104560030196363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c33fc95768754250800000000000000
+      internalID: 5928276869786842054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582e26d335ad5a400800000000000000
+      internalID: 334913798356001413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53795c968ff288f0800000000000000
+      internalID: -539588051717229732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_16
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b48ed30754ecc9f0800000000000000
+      internalID: -446731200638319439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8392d56857e7640800000000000000
+      internalID: 5079626649669548202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_18
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1db5827c7f00f6d0800000000000000
+      internalID: -2958847928010687206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e588f6ea16cbef0800000000000000
+      internalID: -91090490630840791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1af68e14c517160800000000000000
+      internalID: 7021494732189573542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1632baa58d5cb6f20800000000000000
+      internalID: 3417042275315426145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737dafe3f6b176a50800000000000000
+      internalID: 6514205550626658103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_23
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2af7d31557b4e10800000000000000
+      internalID: 2182967436175713007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_VFX_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25bd901d02e8dbd90800000000000000
+      internalID: -7080346767559369902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 10c5d37d7c968d64da6ea8388c58982c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":5.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Spirit_VFX_0: 7724155836683841309
+      Spirit_VFX_1: -6664999135727292607
+      Spirit_VFX_10: 4672944972428487632
+      Spirit_VFX_11: 4342357206393059348
+      Spirit_VFX_12: 1512104560030196363
+      Spirit_VFX_13: 5928276869786842054
+      Spirit_VFX_14: 334913798356001413
+      Spirit_VFX_15: -539588051717229732
+      Spirit_VFX_16: -446731200638319439
+      Spirit_VFX_17: 5079626649669548202
+      Spirit_VFX_18: -2958847928010687206
+      Spirit_VFX_19: -91090490630840791
+      Spirit_VFX_2: 5186231415653099623
+      Spirit_VFX_20: 7021494732189573542
+      Spirit_VFX_21: 3417042275315426145
+      Spirit_VFX_22: 6514205550626658103
+      Spirit_VFX_23: 2182967436175713007
+      Spirit_VFX_24: -7080346767559369902
+      Spirit_VFX_3: 6136591738306547566
+      Spirit_VFX_4: -5311757641744580746
+      Spirit_VFX_5: 4103184539391104382
+      Spirit_VFX_6: -6362305214696231464
+      Spirit_VFX_7: 4780248397081270407
+      Spirit_VFX_8: -9165013583870532945
+      Spirit_VFX_9: -3232536353587318680
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

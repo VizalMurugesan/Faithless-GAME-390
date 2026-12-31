@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: 34f0b90fb78cc5e42823bd8315d894b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3098415207841200271
+    second: zombieleft_attack_flatenned-Sheet_0
+  - first:
+      213: -9011073443627840785
+    second: zombieleft_attack_flatenned-Sheet_1
+  - first:
+      213: 737153829755614268
+    second: zombieleft_attack_flatenned-Sheet_2
+  - first:
+      213: -224082412711704822
+    second: zombieleft_attack_flatenned-Sheet_3
+  - first:
+      213: -1878871062073992396
+    second: zombieleft_attack_flatenned-Sheet_4
+  - first:
+      213: -8771069686814294729
+    second: zombieleft_attack_flatenned-Sheet_5
+  - first:
+      213: -316121284073387498
+    second: zombieleft_attack_flatenned-Sheet_6
+  - first:
+      213: -4338767010691818920
+    second: zombieleft_attack_flatenned-Sheet_7
+  - first:
+      213: 7276107111068373974
+    second: zombieleft_attack_flatenned-Sheet_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zombieleft_attack_flatenned-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 112
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88fa062738cffa20800000000000000
+      internalID: 3098415207841200271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombieleft_attack_flatenned-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 0
+        width: 112
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea4b9b127c32f280800000000000000
+      internalID: -9011073443627840785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombieleft_attack_flatenned-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 0
+        width: 112
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34f667a085ea3a00800000000000000
+      internalID: 737153829755614268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombieleft_attack_flatenned-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 0
+        width: 112
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0708ed9b36e3ecf0800000000000000
+      internalID: -224082412711704822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombieleft_attack_flatenned-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 0
+        width: 112
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b915649b8ece5e0800000000000000
+      internalID: -1878871062073992396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombieleft_attack_flatenned-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 0
+        width: 112
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dbc394796e64680800000000000000
+      internalID: -8771069686814294729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombieleft_attack_flatenned-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 0
+        width: 132
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a8dd4fd59ec9bf0800000000000000
+      internalID: -316121284073387498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombieleft_attack_flatenned-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 0
+        width: 112
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ad78c346a99c3c0800000000000000
+      internalID: -4338767010691818920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombieleft_attack_flatenned-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 0
+        width: 112
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d39ce6fddce9f460800000000000000
+      internalID: 7276107111068373974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zombieleft_attack_flatenned-Sheet_0: 3098415207841200271
+      zombieleft_attack_flatenned-Sheet_1: -9011073443627840785
+      zombieleft_attack_flatenned-Sheet_2: 737153829755614268
+      zombieleft_attack_flatenned-Sheet_3: -224082412711704822
+      zombieleft_attack_flatenned-Sheet_4: -1878871062073992396
+      zombieleft_attack_flatenned-Sheet_5: -8771069686814294729
+      zombieleft_attack_flatenned-Sheet_6: -316121284073387498
+      zombieleft_attack_flatenned-Sheet_7: -4338767010691818920
+      zombieleft_attack_flatenned-Sheet_8: 7276107111068373974
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

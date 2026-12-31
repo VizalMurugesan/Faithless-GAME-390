@@ -1,0 +1,258 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6e7b253b41c129448c2aa7ee0e85355, type: 3}
+  m_Name: CodexDatabase
+  m_EditorClassIdentifier: 
+  entries:
+  - codexID: Artifact_Accelerant Spirits
+    category: 0
+    displayName: Accelerant Spirits
+    description: A spirits giving you 25% attack speed.
+    icon: {fileID: 7119949228138555041, guid: 6a354d87f1e91c94fa931a6f019fdc37, type: 3}
+  - codexID: Artifact_Altar Shield
+    category: 0
+    displayName: Altar Shield
+    description: Spawns orbiting candles that deal damage on contact
+    icon: {fileID: -6104052219717496094, guid: dfe82e8a823110049b100047e59d3b62, type: 3}
+  - codexID: Artifact_Bloody Mary
+    category: 0
+    displayName: Bloody Mary
+    description: Halves your health but doubles damage
+    icon: {fileID: 21300000, guid: 8edd30e3f564aff4393fa70094473b78, type: 3}
+  - codexID: Artifact_Blue Wandering Spirit
+    category: 0
+    displayName: Blue Wandering Spirit
+    description: Spawns a spirit that wanders around damaging enemies and freezing
+      them
+    icon: {fileID: 1415013257182425767, guid: 6a354d87f1e91c94fa931a6f019fdc37, type: 3}
+  - codexID: Artifact_Chained Spirit
+    category: 0
+    displayName: Chained Spirit
+    description: Doubles health but summons a spirit that hunts you down
+    icon: {fileID: 21300000, guid: 126418dc056170e4ba900a3046b32901, type: 3}
+  - codexID: Artifact_Chalice of Destruction
+    category: 0
+    displayName: Chalice of Destruction
+    description: A chance of shooting a projectile to the nearest enemy when attacking.
+    icon: {fileID: 21300000, guid: 1754dcafac1c8694ba63784c41b8dc37, type: 3}
+  - codexID: Artifact_Chronovisor
+    category: 0
+    displayName: Chronovisor
+    description: On a fatal blow, protects the player and gives half the health.
+      Artifact is destroyed
+    icon: {fileID: 21300000, guid: f8e283aba50e70944982123902802d5b, type: 3}
+  - codexID: Artifact_Communion Bread
+    category: 0
+    displayName: Communion Bread
+    description: Increases max HP by 40%
+    icon: {fileID: -4768134022299060562, guid: 919a97517c64c3d4b9dd44ad1f148a1b, type: 3}
+  - codexID: Artifact_Communion Wine
+    category: 0
+    displayName: Communion Wine
+    description: Regenerates health over time
+    icon: {fileID: -6419967790201699706, guid: cea839bf99d2da74594bdf72f25e738c, type: 3}
+  - codexID: Artifact_Corrupted Cloak
+    category: 0
+    displayName: Corrupted Cloak
+    description: Chance of giving posion effect when hitting an enemy.
+    icon: {fileID: 21300000, guid: 9a3b5e5265aae894cb908bc951feb7e5, type: 3}
+  - codexID: Artifact_Cursed Skull
+    category: 0
+    displayName: Cursed Skull
+    description: Enemies explode after being killed, but each attack costs HP.
+    icon: {fileID: 21300000, guid: 22ac4a41c6fc9b84484c352f838ff52f, type: 3}
+  - codexID: Artifact_Frozen Holy Water
+    category: 0
+    displayName: Frozen Holy Water
+    description: Attacks have a 30% chance to freeze enemies and steal their life
+      force.
+    icon: {fileID: 21300000, guid: 75f6b455ce1d0d04682ce24616ddfa64, type: 3}
+  - codexID: Artifact_Golden Horseshoe
+    category: 0
+    displayName: Golden Horseshoe
+    description: Restores a small amount of HP after each enemy kill.
+    icon: {fileID: 21300000, guid: d7f923fb2d055164cac778d464a51193, type: 3}
+  - codexID: Artifact_Greedy Communion Basket
+    category: 0
+    displayName: Greedy Communion Basket
+    description: No more artifacts can be collected, All new artifacts will instead
+      feed the basket and increase a random stat.
+    icon: {fileID: -2090962702622910937, guid: cc058114606f2ab4c8e3ff252f743a9f, type: 3}
+  - codexID: Artifact_Green Wandering Spirit
+    category: 0
+    displayName: Green Wandering Spirit
+    description: Spawns a spirit that wanders around damaging enemies and poisoning
+      them
+    icon: {fileID: 8561092883225341503, guid: 6a354d87f1e91c94fa931a6f019fdc37, type: 3}
+  - codexID: Artifact_Holy Fire
+    category: 0
+    displayName: Holy Fire
+    description: 30% chance to set enemies ablaze.
+    icon: {fileID: 21300000, guid: 63cb4f8fce97b6d42aea1273676e3799, type: 3}
+  - codexID: Artifact_Keymaster Ring
+    category: 0
+    displayName: Keymaster Ring
+    description: 30% chance of healing all allies when opening doors
+    icon: {fileID: -3781065262070074431, guid: 12093d171af98f949acd37d8957614c9, type: 3}
+  - codexID: Artifact_Lucky Bullet
+    category: 0
+    displayName: Lucky Bullet
+    description: Chance of restoring health after a kill
+    icon: {fileID: 21300000, guid: 758236dba4ffef245924680190218d26, type: 3}
+  - codexID: Artifact_Nun's Veil
+    category: 0
+    displayName: Nun's Veil
+    description: Attacks have a 5% chance to heal you and those nearby.
+    icon: {fileID: 3651557272142401610, guid: 6f9af3d913c243b4f8026b35d3c44169, type: 3}
+  - codexID: Artifact_Ornate Fan
+    category: 0
+    displayName: Ornate Fan
+    description: Applies 2X knockback to attacks.
+    icon: {fileID: 21300000, guid: bca58691e8cd2254e8bd2feac5b50680, type: 3}
+  - codexID: Artifact_Red Wandering Spirit
+    category: 0
+    displayName: Red Wandering Spirit
+    description: Spawns a spirit that wanders around damaging enemies and burning
+      them.
+    icon: {fileID: -4232686064483538635, guid: 6a354d87f1e91c94fa931a6f019fdc37, type: 3}
+  - codexID: Artifact_Rosary
+    category: 0
+    displayName: Rosary
+    description: Increases damage by 20%.
+    icon: {fileID: 21300000, guid: 3e4881bd6b565c84192455f3b23ded08, type: 3}
+  - codexID: Artifact_Touch of Death
+    category: 0
+    displayName: Touch of Death
+    description: After a period of time, a random enemy is selcted and pulverized.
+    icon: {fileID: -4443236588103384466, guid: 99ca0b2417d260a42838fa53f46a7d06, type: 3}
+  - codexID: Artifact_Unnervering Doll
+    category: 0
+    displayName: Unnervering Doll
+    description: 33% chance to petrify enemies.
+    icon: {fileID: 21300000, guid: 44b0448fbb5df734aabb5560e23d6c20, type: 3}
+  - codexID: Artifact_Unstable Crystal
+    category: 0
+    displayName: Unstable Crystal
+    description: 50% boost on damage and 100% boost on movement speed. But receive
+      50% more damage.
+    icon: {fileID: 21300000, guid: d04a3ae348ad20a41a7c4a54df214f00, type: 3}
+  - codexID: Miracle_Cherub's Kiss
+    category: 1
+    displayName: Cherub's Kiss
+    description: On activation the attack gets charged with a special force granting
+      a charged shot.
+    icon: {fileID: -7192646340874604904, guid: 1ce3f76c1b5b0a94b9706057ec33c0fe, type: 3}
+  - codexID: Miracle_Disarming Love
+    category: 1
+    displayName: Disarming Love
+    description: Marks enemies in a range for 30 seconds, receiving 2X damage.
+    icon: {fileID: -3497541736183496405, guid: cb6593894ef02ce4fa7b5df745a35238, type: 3}
+  - codexID: Miracle_Divine Bulwark
+    category: 1
+    displayName: Divine Bulwark
+    description: Personal shield that blocks 3 hits or lasts 15 seconds.
+    icon: {fileID: 7969076307613390574, guid: 7f4116dd266ab1647892cc1a11baf7e3, type: 3}
+  - codexID: Miracle_Divine Presence
+    category: 1
+    displayName: Divine Presence
+    description: Produces light upon activation, stunning any enemies within the
+      light range.
+    icon: {fileID: -1646293124100725360, guid: ff7596af4697b3844b8200d0077ce44c, type: 3}
+  - codexID: Miracle_Gabriels Gift
+    category: 1
+    displayName: Gabriels Gift
+    description: Setup a light field stunning enemies.
+    icon: {fileID: 2666623003040129673, guid: 93ab41af97a8f93449450ce0551ce3bb, type: 3}
+  - codexID: Miracle_Gambler's Token
+    category: 1
+    displayName: Gambler's Token
+    description: Kill lost souls and absorb their power. Will the dice yield a blessing
+      or a curse?
+    icon: {fileID: -954145505041386662, guid: 6f81bf1227acb2b489ff9f9b7a3d7a50, type: 3}
+  - codexID: Miracle_Holy Blast
+    category: 1
+    displayName: Holy Blast
+    description: Fires a projectile dealing damage to enemies (can shoot upt to 3).
+    icon: {fileID: 5115224760202786847, guid: ecbb80a78b43abe4ea9508409379faf1, type: 3}
+  - codexID: Miracle_Saving Grace
+    category: 1
+    displayName: Saving Grace
+    description: +50% on movement and attack speed.
+    icon: {fileID: 5852269896382883936, guid: 054acc78fd38e11429040059bbaa9030, type: 3}
+  - codexID: Miracle_Warding Ring
+    category: 1
+    displayName: Warding Ring
+    description: Placeable field dealing constant damage to enemies inside it.
+    icon: {fileID: -8627639289802217288, guid: 6530da8fb8808274c881683303dda6a7, type: 3}
+  - codexID: Enemy_Doll
+    category: 2
+    displayName: Enemy_Doll
+    description: Possesed doll, that splits in half upon being killed.
+    icon: {fileID: 7288107238048413987, guid: a1a3ec3d30152b449ae725599bf4a70c, type: 3}
+  - codexID: Enemy_Graverobber Zombie
+    category: 2
+    displayName: Graverobber Zombie
+    description: Zombie that has a chance to steal your lantern.
+    icon: {fileID: 21300000, guid: e99fd04dd15661c4e84d17d81b1a81ec, type: 3}
+  - codexID: Enemy_Lich
+    category: 2
+    displayName: Lich
+    description: Enemy that can spawn 2 rings. One will summon enemies, and the other
+      is a damage ring damaging the players
+    icon: {fileID: 21300000, guid: 11b8fdd342e8f3f44825252f8b184469, type: 3}
+  - codexID: Enemy_Napalm Zombie
+    category: 2
+    displayName: Napalm Zombie
+    description: Zombie that jumps towards the players and explodes upon death.
+    icon: {fileID: 21300000, guid: 34fc160bc82f3894fa354e261e965f09, type: 3}
+  - codexID: Enemy_Phantom
+    category: 2
+    displayName: Phantom
+    description: Invisible enemy, becomes visible once a lantern is pointing at it.
+    icon: {fileID: -9046599713290956115, guid: 93a1a625312e85c4797d4fd79d7304f7, type: 3}
+  - codexID: Enemy_Wraith
+    category: 2
+    displayName: Wraith
+    description: Enemy that has a chance to scream at the player.
+    icon: {fileID: 3135043306336759405, guid: 08be6f4e67fa9b74e850ab674ed5ec53, type: 3}
+  - codexID: Enemy_Zombie
+    category: 2
+    displayName: Zombie
+    description: Basic melee enemy.
+    icon: {fileID: 21300000, guid: c91afe10710afa34c847e1d234e1c589, type: 3}
+  - codexID: Archdemon_Edward
+    category: 3
+    displayName: Edward
+    description: Edward will throw his chains towards the player, and hunt you down.
+    icon: {fileID: -1848884514387790217, guid: 751775a21656cdf47b9bdd72f040fbba, type: 3}
+  - codexID: Archdemon_Meredith
+    category: 3
+    displayName: Meredith
+    description: Meredith will scream at the player doing damage and knockback, as
+      well as spawn her minions.
+    icon: {fileID: -9151801778563014183, guid: 2737f1041c9854b4d88c8aa2eb0e068d, type: 3}
+  - codexID: Archdemon_Richter
+    category: 3
+    displayName: Richter
+    description: The final archdemon. You made it, prepare for his wraith.
+    icon: {fileID: 6308860636952781735, guid: af1bc09fa66df4a4cafcb42f218b5dde, type: 3}
+  - codexID: Archdemon_Vanessa
+    category: 3
+    displayName: Vanessa
+    description: Vanessa will spawn her minions, or bring the player nearby her and
+      freezing them.
+    icon: {fileID: -253992926545226054, guid: 70e48d0044ab644499b9e5ce5bc6e699, type: 3}
+  - codexID: Archdemon_Vincent
+    category: 3
+    displayName: Vincent
+    description: Bulky archdemon
+    icon: {fileID: -8096416095507124168, guid: 2f1756b8664eb9d418d1ef822d92ee77, type: 3}
